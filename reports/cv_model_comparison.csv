@@ -1,0 +1,7 @@
+model,best_params,cv_f1_mean,cv_f1_std,cv_recall_mean,cv_roc_auc_mean,fit_time_s
+LogisticRegression,"{'C': 100.0, 'class_weight': None, 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': None, 'max_",0.8362956154058278,0.012718345050214006,0.8015810276679842,0.8977326216456651,0.34117193499992027
+SVM,"{'C': 10, 'break_ties': False, 'cache_size': 200, 'class_weight': None, 'coef0': 0.0, 'decision_function_shape': 'ovr', ",0.8270478059951744,0.03297287271810742,0.78300395256917,0.8968356924878664,0.32982268700015993
+k-NN,"{'algorithm': 'auto', 'leaf_size': 30, 'metric': 'minkowski', 'metric_params': None, 'n_jobs': None, 'n_neighbors': 3, '",0.8175261324041811,0.03036512899917146,0.791699604743083,0.8768394648829432,0.42518842899994524
+LDA,"{'covariance_estimator': None, 'n_components': None, 'priors': None, 'shrinkage': None, 'solver': 'svd', 'store_covarian",0.8128324388789505,0.025741904703127146,0.7656126482213439,0.8993434906478385,0.3905259529999512
+QDA,"{'priors': None, 'reg_param': 0.1, 'store_covariance': False, 'tol': 0.0001}",0.79624822793251,0.027051645199715403,0.7743083003952569,0.8679594157855026,0.41625635500008684
+GaussianNB,"{'priors': None, 'var_smoothing': 1e-09}",0.7494694733239207,0.02145802947619651,0.8458498023715414,0.8772890555499252,0.33976222899991626
